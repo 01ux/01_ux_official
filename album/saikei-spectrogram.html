@@ -32,7 +32,7 @@
     .delay-1{animation-delay:.10s}.delay-2{animation-delay:.22s}.delay-3{animation-delay:.34s}
     .delay-4{animation-delay:.46s}.delay-5{animation-delay:.58s}.delay-6{animation-delay:.70s}
     @media(max-width:520px){body{padding:36px 16px calc(100px + env(safe-area-inset-bottom))}h1{font-size:1.85rem}section{padding:20px}}
-      html{background:#08080a}html{overscroll-behavior:none}body>*:not(.bg-gradient):not(.bg-noise){position:relative;z-index:1}
+      html{background:#08080a}html{overscroll-behavior:none}body>*:not(.bg-gradient):not(.bg-noise):not(main):not(.container):not(footer){position:relative;z-index:1}main,.container{position:static}main>*:not(footer),.container>*:not(footer){position:relative;z-index:1}
   </style>
   <meta name="description" content="景算/Keisan Official Web Site">
   <meta name="theme-color" content="#201712">  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
