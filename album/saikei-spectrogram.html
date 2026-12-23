@@ -11,8 +11,8 @@
   <style>
     *{box-sizing:border-box;margin:0;padding:0}
     body{font-family:'Inter','Zen Kaku Gothic New',sans-serif;color:#f1f5f9;background:#08080a;min-height:100vh;min-height:100vh;height:100dvh;padding:50px 20px;line-height:1.7}
-    .bg-gradient{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:-2;background:radial-gradient(circle at 80% 20%,rgba(249,115,22,.18) 0%,transparent 45%),radial-gradient(circle at 20% 75%,rgba(234,88,12,.12) 0%,transparent 50%),radial-gradient(circle at 50% 50%,rgba(255,255,255,.03) 0%,transparent 70%),#08080a}
-    .bg-noise{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:-1;opacity:.22;pointer-events:none;background:url('data:image/svg+xml;utf8,<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="1.7" numOctaves="4" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noiseFilter)"/></svg>')}
+    .bg-gradient{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:0;background:radial-gradient(circle at 80% 20%,rgba(249,115,22,.18) 0%,transparent 45%),radial-gradient(circle at 20% 75%,rgba(234,88,12,.12) 0%,transparent 50%),radial-gradient(circle at 50% 50%,rgba(255,255,255,.03) 0%,transparent 70%),#08080a}
+    .bg-noise{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:0;opacity:.22;pointer-events:none;background:url('data:image/svg+xml;utf8,<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="1.7" numOctaves="4" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noiseFilter)"/></svg>')}
     main{max-width:680px;margin:0 auto}
     .back{display:inline-block;color:#f97316;text-decoration:none;font-family:'Inter','Zen Kaku Gothic New',sans-serif;font-weight:700;letter-spacing:.08em;transition:transform .2s ease,color .3s ease}.back:hover{color:#fdba74;transform:translateX(-3px)}.back:active{transform:scale(.97)}
     header{text-align:center;margin:44px 0 40px}
@@ -32,7 +32,7 @@
     .delay-1{animation-delay:.10s}.delay-2{animation-delay:.22s}.delay-3{animation-delay:.34s}
     .delay-4{animation-delay:.46s}.delay-5{animation-delay:.58s}.delay-6{animation-delay:.70s}
     @media(max-width:520px){body{padding:36px 16px}h1{font-size:1.85rem}section{padding:20px}}
-      html{background:#08080a;overscroll-behavior:none}
+      html{overscroll-behavior:none}body>*:not(.bg-gradient):not(.bg-noise){position:relative;z-index:1}
   </style>
   <meta name="description" content="景算/Keisan Official Web Site">
   <meta name="theme-color" content="#050508">
