@@ -27,7 +27,7 @@
       min-height: 100vh;
       min-height: 100dvh;
       display: block;
-      padding: calc(50px + env(safe-area-inset-top)) 20px calc(50px + env(safe-area-inset-bottom));
+      padding: calc(50px + env(safe-area-inset-top)) 20px calc(100px + env(safe-area-inset-bottom));
       position: relative;
       overflow-x: hidden;
     }
@@ -292,7 +292,7 @@
     /* --------------------------------------------------
        FOOTER
     -------------------------------------------------- */
-    footer {
+    footer { position: fixed; left: 0; right: 0; bottom: calc(24px + env(safe-area-inset-bottom)); text-align: center; z-index: 2;
       font-family: 'Inter', 'Zen Kaku Gothic New', sans-serif;
       text-align: center;
       font-size: 0.75rem;
@@ -307,7 +307,7 @@
     -------------------------------------------------- */
     @media (max-width: 520px) {
       body {
-        padding: calc(36px + env(safe-area-inset-top)) 16px calc(36px + env(safe-area-inset-bottom));
+        padding: calc(36px + env(safe-area-inset-top)) 16px calc(100px + env(safe-area-inset-bottom));
       }
 
       .artist-name {
