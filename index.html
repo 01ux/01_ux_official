@@ -34,32 +34,6 @@
     }
 
     /* --------------------------------------------------
-       GIMMICK: SCREEN RIPPLE EFFECT (修正版波紋)
-    -------------------------------------------------- */
-    .ripple-effect {
-      position: fixed;
-      width: 200px;
-      height: 200px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(249, 115, 22, 0.45) 0%, rgba(234, 88, 12, 0.15) 40%, transparent 70%);
-      pointer-events: none;
-      transform: translate(-50%, -50%) scale(0);
-      animation: rippleAnimation 0.6s ease-out forwards;
-      z-index: 9999;
-    }
-
-    @keyframes rippleAnimation {
-      0% {
-        transform: translate(-50%, -50%) scale(0);
-        opacity: 1;
-      }
-      100% {
-        transform: translate(-50%, -50%) scale(1.8);
-        opacity: 0;
-      }
-    }
-
-    /* --------------------------------------------------
        FADE IN ANIMATION (OPTIMIZED SOFT EFFECT)
     -------------------------------------------------- */
     @keyframes fadeInUp {
@@ -157,7 +131,6 @@
       font-weight: 700;
       letter-spacing: 0.35em;
       color: #f8fafc;
-      text-transform: uppercase;
       margin-bottom: 20px;
       display: flex;
       align-items: center;
@@ -230,18 +203,6 @@
       font-size: 0.95rem;
       font-weight: 700;
       letter-spacing: 0.08em;
-    }
-
-    .arrow-icon {
-      width: 16px;
-      height: 16px;
-      stroke: #94a3b8;
-      transition: transform 0.3s ease, stroke 0.3s ease;
-    }
-
-    .social-card:hover .arrow-icon {
-      stroke: #f97316;
-      transform: translateX(4px);
     }
 
     /* --------------------------------------------------
@@ -319,57 +280,21 @@
     }
 
     .release-title {
-      font-size: 1.05rem;
+      font-size: clamp(0.72rem, 3.4vw, 1.05rem);
       font-weight: 700;
       color: #ffffff;
       margin-bottom: 12px;
       line-height: 1.35;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
     }
 
-    .listen-badge {
-      font-family: 'Syne', sans-serif;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #f97316;
-      letter-spacing: 0.08em;
-    }
-
-    /* --------------------------------------------------
-       GIMMICK: EQUALIZER ANIMATION (音波演出)
-    -------------------------------------------------- */
-    .equalizer {
-      display: inline-flex;
-      align-items: flex-end;
-      gap: 2px;
-      height: 11px;
-      margin-right: 2px;
-    }
-
-    .equalizer span {
-      width: 2px;
-      background-color: #f97316;
-      border-radius: 1px;
-      animation: bounce 1.2s ease-in-out infinite alternate;
-    }
-
-    .equalizer span:nth-child(1) { height: 40%; animation-delay: 0.1s; }
-    .equalizer span:nth-child(2) { height: 100%; animation-delay: 0.3s; }
-    .equalizer span:nth-child(3) { height: 60%; animation-delay: 0.2s; }
-
-    @keyframes bounce {
-      0% { height: 20%; }
-      100% { height: 100%; }
-    }
 
     /* --------------------------------------------------
        FOOTER
     -------------------------------------------------- */
     footer {
-      font-family: 'Syne', sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       text-align: center;
       font-size: 0.75rem;
       font-weight: 600;
@@ -407,11 +332,19 @@
         margin-bottom: 8px;
       }
 
-      .listen-badge {
-        font-size: 0.72rem;
-      }
     }
   </style>
+  <meta name="description" content="景算/Keisan Official Web Site">
+  <meta name="theme-color" content="#050508">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="景算 Official Web Site">
+  <meta property="og:title" content="景算 Official Web Site">
+  <meta property="og:description" content="景算/Keisan Official Web Site">
+  <meta property="og:url" content="https://01ux.github.io/01_ux_official/">
+  <meta property="og:image" content="https://01ux.github.io/01_ux_official/images/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
@@ -440,7 +373,6 @@
             </svg>
             <span class="social-name">X (Twitter)</span>
           </div>
-          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
 
         <!-- YouTube -->
@@ -451,7 +383,6 @@
             </svg>
             <span class="social-name">YouTube</span>
           </div>
-          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
 
         <!-- TikTok -->
@@ -462,7 +393,6 @@
             </svg>
             <span class="social-name">TikTok</span>
           </div>
-          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
 
       </div>
@@ -473,24 +403,16 @@
       <h2 class="section-title animate-fade delay-6">Releases</h2>
       <div class="releases-grid">
 
-        <!-- 夢路スケッチ -->
-        <a href="https://big-up.style/lAQhD7lbqO" target="_blank" rel="noopener noreferrer" class="release-card animate-fade delay-7">
-          <div class="release-jacket-wrapper">
-            <img src="images/1st.png" alt="夢路スケッチ ジャケット" class="release-jacket" loading="lazy">
-          </div>
+        <!-- 再景スペクトログラム -->
+        <a href="album/saikei-spectrogram.html" class="release-card animate-fade delay-7">
+          <div class="release-jacket-wrapper"><img src="images/3rd.png" alt="再景スペクトログラム ジャケット" class="release-jacket" loading="lazy"></div>
           <div class="release-info">
             <div>
-              <span class="release-date">2023.08.14</span>
-              <h3 class="release-title">夢路スケッチ</h3>
+              <span class="release-date">Coming Soon</span>
+              <h3 class="release-title">再景スペクトログラム</h3>
             </div>
-            <span class="listen-badge">
-              <span class="equalizer"><span></span><span></span><span></span></span>
-              Listen / Stream
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </span>
-          </div>
+</div>
         </a>
-
         <!-- 夕景ポリフォニック -->
         <a href="https://big-up.style/RKJvoKV9un" target="_blank" rel="noopener noreferrer" class="release-card animate-fade delay-8">
           <div class="release-jacket-wrapper">
@@ -501,12 +423,19 @@
               <span class="release-date">2024.11.01</span>
               <h3 class="release-title">夕景ポリフォニック</h3>
             </div>
-            <span class="listen-badge">
-              <span class="equalizer"><span></span><span></span><span></span></span>
-              Listen / Stream
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </span>
+</div>
+        </a>
+        <!-- 夢路スケッチ -->
+        <a href="https://big-up.style/lAQhD7lbqO" target="_blank" rel="noopener noreferrer" class="release-card animate-fade delay-7">
+          <div class="release-jacket-wrapper">
+            <img src="images/1st.png" alt="夢路スケッチ ジャケット" class="release-jacket" loading="lazy">
           </div>
+          <div class="release-info">
+            <div>
+              <span class="release-date">2023.08.14</span>
+              <h3 class="release-title">夢路スケッチ</h3>
+            </div>
+</div>
         </a>
 
       </div>
@@ -514,30 +443,11 @@
 
     <!-- Footer -->
     <footer class="animate-fade delay-9">
-      <p>&copy; KEISAN All Rights Reserved.</p>
+      <p>&copy; 2026 KEISAN</p>
     </footer>
 
   </div>
 
-  <!-- タップ波紋スクリプト（修正版） -->
-  <script>
-    const createRipple = (x, y) => {
-      const ripple = document.createElement('div');
-      ripple.className = 'ripple-effect';
-      ripple.style.left = `${x}px`;
-      ripple.style.top = `${y}px`;
-      
-      document.body.appendChild(ripple);
-
-      setTimeout(() => {
-        ripple.remove();
-      }, 600);
-    };
-
-    window.addEventListener('pointerdown', (e) => {
-      createRipple(e.clientX, e.clientY);
-    });
-  </script>
 
 </body>
 </html>
