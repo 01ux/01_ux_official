@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>景算/Keisan - Official Links</title>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,10 +26,8 @@
       background:url('data:image/svg+xml;utf8,<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="1.7" numOctaves="4" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noiseFilter)"/></svg>'),radial-gradient(circle at 80% 20%,rgba(249,115,22,.18) 0%,transparent 45%),radial-gradient(circle at 20% 75%,rgba(234,88,12,.12) 0%,transparent 50%),radial-gradient(circle at 50% 50%,rgba(255,255,255,.03) 0%,transparent 70%),#08080a;background-attachment:fixed,fixed,fixed,fixed,fixed;
       min-height: 100vh;
       min-height: 100dvh;
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      padding: 50px 20px;
+      display: block;
+      padding: calc(50px + env(safe-area-inset-top)) 20px calc(50px + env(safe-area-inset-bottom));
       position: relative;
       overflow-x: hidden;
     }
@@ -309,7 +307,7 @@
     -------------------------------------------------- */
     @media (max-width: 520px) {
       body {
-        padding: 36px 16px;
+        padding: calc(36px + env(safe-area-inset-top)) 16px calc(36px + env(safe-area-inset-bottom));
       }
 
       .artist-name {
@@ -337,7 +335,7 @@
       html{overscroll-behavior:none}body>*:not(.bg-gradient):not(.bg-noise){position:relative;z-index:1}
   </style>
   <meta name="description" content="景算/Keisan Official Web Site">
-  <meta name="theme-color" content="#050508">
+  <meta name="theme-color" content="#17100c">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
   <meta property="og:type" content="website">
